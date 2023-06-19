@@ -9,3 +9,23 @@ No. I've investigated this however Apple don't permit widgets to load frequently
 
 ## Could you trigger alerts? e.g. when battery level gets below a specific amount
 No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation.
+
+## I've spotted a bug! What should I do?
+Please email me via the settings page link and let me know as much as you can. e.g. iOS version, device and full details to recreate the issue.
+
+## I've got an idea for a new feature
+Please email me via the settings page link and I can add it to my list. Most of the features in the app have come from user suggestions so you're not the first.
+
+## What new features are on your TODO list already?
+- Exports
+- Graphs grouped by unit
+- Additional summaries on the Home Screen
+- Updating battery force charge settings
+
+All these features have to be implemented on both iOS and Android so they can take a little while.
+
+## I'm a developer and would like to write a new feature
+Great, i'm open for support! Please open a PR with your changes on the [GitHub repository](https://github.com/alpriest/EnergyStats)
+
+## I'm a designer and would to like to improve your designs
+Great - i'm not a designer so would love any help! Please get in touch via the settings page link.
