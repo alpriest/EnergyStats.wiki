@@ -14,7 +14,7 @@ No. This requires the data to be fetched very frequently for it to be accurate e
 Please email me via the settings page link and let me know as much as you can. e.g. iOS version, device and full details to recreate the issue.
 
 ## I've got an idea for a new feature
-Please email me via the settings page link and I can add it to my list. Most of the features in the app have come from user suggestions so you're not the first.
+Most of the features in the app have come from user suggestions so please email me via the settings page link and I can add it to my list if it's possible.
 
 ## What new features are on your TODO list already?
 Here's a non-exhaustive list:
