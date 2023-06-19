@@ -16,7 +16,7 @@ Please email me via the settings page link and let me know as much as you can. e
 ## I've got an idea for a new feature
 Most of the features in the app have come from user suggestions so please email me via the settings page link and I can add it to my list if it's possible.
 
-## What new features are on your TODO list already?
+## What new features are on your TODO list already?
 Here's a non-exhaustive list:
 
 - Exports
