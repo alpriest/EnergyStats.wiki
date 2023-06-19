@@ -17,6 +17,7 @@ Please email me via the settings page link and let me know as much as you can. e
 Please email me via the settings page link and I can add it to my list. Most of the features in the app have come from user suggestions so you're not the first.
 
 ## What new features are on your TODO list already?
+
 - Exports
 - Graphs grouped by unit
 - Additional summaries on the Home Screen
