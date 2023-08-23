@@ -7,6 +7,9 @@ FoxESS don't total their data correctly so it shows in the app. For example if y
 ## Could you build a Widget?
 No. I've investigated this however Apple don't permit widgets to load frequently enough. As described in [this article](https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date) a widget is permitted approximately 40-70 refreshes per day based on rules iOS determines. This means the data could be 30 minutes old, or worse.
 
+## Could you build Siri/Shortcuts integration?
+Yes! The app supports a [Shortcut](https://support.apple.com/en-gb/guide/shortcuts/welcome/ios) for checking your battery SOC, and also ask Siri to "Check my battery storage SOC" to hear it spoken to you. More integrations coming.
+
 ## Could you trigger alerts? e.g. when battery level gets below a specific amount
 No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation.
 
@@ -19,10 +22,11 @@ Most of the features in the app have come from user suggestions so please email 
 ## What new features are on your TODO list already?
 Here's a non-exhaustive list:
 
-- Exports
 - Graphs grouped by unit
 - Additional summaries on the Home Screen
-- Updating battery force charge settings
+- Custom earnings calculations
+- Support for power users (ie those with more than 10 devices)
+- Sticky and custom parameter property sets 
 
 All these features have to be implemented on both iOS and Android so they can take a little while.
 
