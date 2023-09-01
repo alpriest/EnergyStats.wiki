@@ -23,10 +23,9 @@ Most of the features in the app have come from user suggestions so please email 
 Here's a non-exhaustive list:
 
 - Graphs grouped by unit
-- Additional summaries on the Home Screen
 - Custom earnings calculations
-- Support for power users (ie those with more than 10 devices)
-- Sticky and custom parameter property sets 
+- Custom parameter property sets 
+- Grid import/export totals on the power flow view
 
 All these features have to be implemented on both iOS and Android so they can take a little while.
 
