@@ -7,6 +7,9 @@ There are losses in the system which are not available on the FoxESS data feed. 
 ## Why don't my data yield totals add up?
 FoxESS don't total their data correctly so it shows in the app. For example if you look at the stats on foxesscloud.com for a given day and sum the yield, then switch to monthly view and look at the same day, you will get different values. The data seen in the Energy Stats app comes directly from FoxESS hence we just report their anomaly.
 
+## Why doesn't the widget update more frequently?
+Widgets are not permitted to force refreshes. They instead must request refreshes on a schedule from iOS which may deny them as there is a maximum number of refreshes per day permitted. The widget is configured to request a refresh every hour to try to prevent inaccurate refreshes and you can manually refresh by tapping it. Note that any interaction counts towards 'daily refreshes' permitted by iOS and so may not function. The guaranteed way to see your SOC is to open the app.
+
 ## Could you trigger alerts? e.g. when battery level gets below a specific amount
 No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation.
 
@@ -16,10 +19,8 @@ Please email me via the settings page link and let me know as much as you can. e
 ## What new features are on your TODO list already?
 Here's a non-exhaustive list:
 
-- Graphs grouped by unit
-- Custom yield calculation
 - Deleting parameter groups
-- Support for routines
+- Update to the public APIs from FoxESS
 
 All these features have to be implemented on both iOS and Android so they can take a little while.
 
