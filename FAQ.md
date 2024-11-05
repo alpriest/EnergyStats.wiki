@@ -13,6 +13,9 @@ Widgets are not permitted to force refreshes. They instead must request refreshe
 ## Could you trigger alerts? e.g. when battery level gets below a specific amount
 No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation.
 
+## My device is offline. How do I reconnect it?
+Please watch [this video](https://youtu.be/Gy8ASwQ984A) provided by Will Eccles. For more assistance please refer to the [FOX Community website](https://foxesscommunity.com/index.php).
+
 ## I've spotted a bug! What should I do?
 Please email me via the settings page link and let me know as much as you can. e.g. iOS version, device and full details to recreate the issue.
 
