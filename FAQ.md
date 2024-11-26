@@ -1,6 +1,23 @@
 ## Can you make the data update more frequently than every 5 minutes?
 Unfortunately this is controlled by FoxESS only making data snapshots available every 5 minutes. If you want more accurate data then check out [Home Assistant](https://www.home-assistant.io) and the [FoxESS_EM plugin](https://github.com/nathanmarlor/foxess_em). Essentially this means running your own computer at home which will read the data from your inverter every second or so and store it locally. You are then bypassing FoxESS entirely.
 
+## How can I change an inverter schedule at a specific time?
+On Android this is nt possible. For iOS v2.71 or later you can follow the steps below
+
+1) Create a schedule using Energy Stats
+2) Open the Shortcuts app on your device (this is supplied by Apple)
+3) Tap the + icon at top right
+4) Tap the 'new shortcut' at the top and choose a meaningful name
+5) Search Actions for 'Activate inverter mode schedule'
+6) Enter the name of your schedule in the 'Template name'
+7) Tap Done
+8) Tap on the Automations tab
+9) Tap 'New automation'
+10) Choose your criteria for the schedule running
+11) Tap next
+12) Choose the name you gave to your automation
+
+
 ## Why don't the numbers on the power flow add up?
 There are losses in the system which are not available on the FoxESS data feed. E.g. your inverter will use some energy to run which it may take from the Solar/battery feed. If you have greater concerns about the numbers please speak to your installer or ask on one the community or Facebook group.
 
@@ -18,14 +35,6 @@ Please watch [this video](https://youtu.be/Gy8ASwQ984A) provided by Will Eccles.
 
 ## I've spotted a bug! What should I do?
 Please email me via the settings page link and let me know as much as you can. e.g. iOS version, device and full details to recreate the issue.
-
-## What new features are on your TODO list already?
-Here's a non-exhaustive list:
-
-- Deleting parameter groups
-- Update to the public APIs from FoxESS
-
-All these features have to be implemented on both iOS and Android so they can take a little while.
 
 ## I'm a developer and would like to write a new feature
 Great, i'm open for support! Please open a PR with your changes on the [GitHub repository](https://github.com/alpriest/EnergyStats)
