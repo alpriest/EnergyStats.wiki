@@ -1,3 +1,6 @@
+## Why does the battery temperature not match the Fox apps?
+FoxESS show the lowest cell temperature in their app and they do not make it available on OpenAPI to 3rd party applications.
+
 ## Can you make the data update more frequently than every 5 minutes?
 Unfortunately this is controlled by FoxESS only making data snapshots available every 5 minutes. If you want more accurate data then check out [Home Assistant](https://www.home-assistant.io) and the [FoxESS_EM plugin](https://github.com/nathanmarlor/foxess_em). Essentially this means running your own computer at home which will read the data from your inverter every second or so and store it locally. You are then bypassing FoxESS entirely.
 
