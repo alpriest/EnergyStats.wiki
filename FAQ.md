@@ -1,3 +1,6 @@
+## Can you add more export rates / times of day so the earnings are more accurate?
+The data you see in Energy Stats is only provided by Fox for a whole hour/day/month/year. Whilst adding more time periods would let you see more accurate earnings when looking at the data by the hour, e.g. on the stats page, this wouldn't be accurate for any other time unit because the data received is just "you used X kWh across the whole day". This would mean you'd see one value when looking at a single day, and a different value when looking at a month of data.
+
 ## Why does the battery temperature not match the Fox apps?
 FoxESS show the lowest cell temperature in their app and they do not make it available on OpenAPI to 3rd party applications.
 
