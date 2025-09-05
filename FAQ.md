@@ -11,8 +11,8 @@ FoxESS show the lowest cell temperature in their app and they do not make it ava
 ## Can you make the data update more frequently than every 5 minutes?
 Unfortunately this is controlled by FoxESS only making data snapshots available every 5 minutes. If you want more accurate data then check out [Home Assistant](https://www.home-assistant.io) and the [FoxESS_EM plugin](https://github.com/nathanmarlor/foxess_em). Essentially this means running your own computer at home which will read the data from your inverter every second or so and store it locally. You are then bypassing FoxESS entirely.
 
-## How can I change an inverter schedule at a specific time?
-On Android this is nt possible. For iOS v2.71 or later you can follow the steps below
+## How can I change an inverter schedule at a specific time, e.g. to reset a schedule at the end of the day?
+On Android this isn't possible. For iOS v2.71 or later you can follow the steps below.
 
 1) Create a schedule using Energy Stats
 2) Open the Shortcuts app on your device (this is supplied by Apple)
@@ -38,7 +38,7 @@ FoxESS don't total their data correctly so it shows in the app. For example if y
 Widgets are not permitted to force refreshes. They instead must request refreshes on a schedule from iOS which may deny them as there is a maximum number of refreshes per day permitted. The widget is configured to request a refresh every hour to try to prevent inaccurate refreshes and you can manually refresh by tapping it. Note that any interaction counts towards 'daily refreshes' permitted by iOS and so may not function. The guaranteed way to see your SOC is to open the app.
 
 ## Could you trigger alerts? e.g. when battery level gets below a specific amount
-No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation.
+No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation. You could use the Shortcuts as shown above to poll your battery level and raise an alert.
 
 ## My device is offline. How do I reconnect it?
 Please watch [this video](https://youtu.be/Gy8ASwQ984A) provided by Will Eccles. For more assistance please refer to the [FOX Community website](https://foxesscommunity.com/index.php) or the [Facebook](https://www.facebook.com/groups/foxessownersgroup) page.
