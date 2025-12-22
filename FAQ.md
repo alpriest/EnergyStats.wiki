@@ -27,12 +27,14 @@ On Android this isn't possible. For iOS v2.71 or later you can follow the steps 
 11) Tap next
 12) Choose the name you gave to your automation
 
-
 ## Why don't the numbers on the power flow add up?
 There are losses in the system which are not available on the FoxESS data feed. E.g. your inverter will use some energy to run which it may take from the Solar/battery feed. If you have greater concerns about the numbers please speak to your installer or ask on one the community or Facebook group.
 
 ## Why don't my data yield totals add up?
-FoxESS don't total their data correctly so it shows in the app. For example if you look at the stats on foxesscloud.com for a given day and sum the yield, then switch to monthly view and look at the same day, you will get different values. The data seen in the Energy Stats app comes directly from FoxESS hence we just report their anomaly.
+FoxESS don't total their data quite correctly. For example if you look at the stats on foxesscloud.com for a given day and sum the yield, then switch to monthly view and look at the same day, you will get different values. The data seen in the Energy Stats app comes directly from FoxESS hence we just report their anomaly.
+
+## Why don't my per-string totals add up to my daily PV generation total?
+The PV generation total is stored in your inverter and contains an accurate total. Fox only take string readings every 5 minutes and Energy Stats performs an integration to calculate a daily total. This means that if you have a spike in generation between the 5 minute readings that would only be captured in the inverter total.
 
 ## Why doesn't the widget update more frequently?
 Widgets are not permitted to force refreshes. They instead must request refreshes on a schedule from iOS which may deny them as there is a maximum number of refreshes per day permitted. The widget is configured to request a refresh every hour to try to prevent inaccurate refreshes and you can manually refresh by tapping it. Note that any interaction counts towards 'daily refreshes' permitted by iOS and so may not function. The guaranteed way to see your SOC is to open the app.
