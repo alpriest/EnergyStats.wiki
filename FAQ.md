@@ -5,6 +5,9 @@ If additional time periods were added it would let you see more accurate earning
 
 The best solution is to use your energy supplier's app which will be accurate, or take a monthly bill and look for the average amount you pay for a unit and enter that into Energy Stats.
 
+## How do I show battery capacity on the power flow screen?
+Tap the battery % amount to toggle between capacity and percentage.
+
 ## Why does the battery temperature not match the Fox apps?
 The FoxESS app shows the lowest cell temperature whilst Energy Stats shows the BMS temperature. FoxESS do not make the lowest cell temperature available to 3rd party applications.
 
