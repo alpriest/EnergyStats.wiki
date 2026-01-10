@@ -1,9 +1,9 @@
 ## Can you add more export rates / times of day so the earnings are more accurate?
 The data you see in Energy Stats is only provided by Fox for a whole hour/day/month/year and not stored within the app.
 
-If additional time periods were added it would let you see more accurate earnings when looking at the data by the hour, e.g. on the stats page for a single day the earning would be accurate as the data is broken down by hour. However when looking at any period other than day, e.g. for a month/year the data wouldn't be accurate as the data just states how much was consumed across the whole day/month/year. This would mean you'd see one value when looking at a single day, and a different value when totalling that at a month of data.
+If more time periods were added in Energy Stats it would only let you see more accurate earnings when looking at the data by the hour. e.g. on the stats page for a single day the earning would be more accurate as the data is broken down by hour. However when looking at any period longer than a day the data wouldn't be accurate as the data just reports how much was consumed across the whole day/month/year. This would mean you'd see one earnings amount when looking at a single day, and a different amount when looking at other date periods.
 
-The best solution is to use your energy supplier's app which will be accurate, or take a monthly bill and look for the average amount you pay for a unit and enter that into Energy Stats.
+The best solution is to use your energy suppliers' app which will be accurate, or take a monthly bill and look for the average amount you pay for a unit and enter that into Energy Stats.
 
 ## How do I show battery capacity on the power flow screen?
 Tap the battery % amount to toggle between capacity and percentage.
