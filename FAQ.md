@@ -46,7 +46,9 @@ This can be done by using the Shortcuts app on your device. This is supplied by 
 1) Drag the "Show notification" between the `If` and `End If`
 1) Configure the "Show notification"
 
-It should look something like this image <img width="400" src="https://github.com/alpriest/EnergyStats/blob/main/Shortcut-Inverter-Status.png">
+It should look something like this image:
+
+![Shortcuts app](https://github.com/alpriest/EnergyStats/blob/main/Shortcut-Inverter-Status.png)
 
 ## Why don't the numbers on the power flow add up?
 There are losses in the system which are not available on the FoxESS data feed. E.g. your inverter will use some energy to run which it may take from the Solar/battery feed. If you have greater concerns about the numbers please speak to your installer or ask on one the community or Facebook group.
