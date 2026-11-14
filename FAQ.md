@@ -30,6 +30,24 @@ On Android this isn't possible. For iOS v2.71 or later you can follow the steps 
 11) Tap next
 12) Choose the name you gave to your automation
 
+## How can I be alerted when my inverter is offline?
+This can be done by using the Shortcuts app on your device. This is supplied by Apple and the steps below may vary depending on iOS version of device capability.
+
+2) Open the Shortcuts app on your device
+3) Tap the + icon
+Search for "Automation", "Time of Day"
+Configure when you'd like the automation to run
+Add more "Time Of Day" automation blocks if you want the automation to run multiple times
+5) Search Actions for "Check Inverter Status", uncheck "Show When Run"
+Search for Scripting, choose `If`
+In the `If` block variable choose "Check Inverter Status", choose "is not" and enter "ONLINE"
+Delete the `Else` block
+Search for "Show notification"
+Drag the "Show notification" between the `If` and `End If`
+Configure the "Show notification"
+
+It should look something like this image ![alt](url)
+
 ## Why don't the numbers on the power flow add up?
 There are losses in the system which are not available on the FoxESS data feed. E.g. your inverter will use some energy to run which it may take from the Solar/battery feed. If you have greater concerns about the numbers please speak to your installer or ask on one the community or Facebook group.
 
