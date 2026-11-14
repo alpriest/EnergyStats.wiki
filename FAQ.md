@@ -15,10 +15,10 @@ The FoxESS app shows the lowest cell temperature whilst Energy Stats shows the B
 Unfortunately this is controlled by FoxESS only making data snapshots available every 5 minutes. If you want more accurate data then check out [Home Assistant](https://www.home-assistant.io) and the [FoxESS_EM plugin](https://github.com/nathanmarlor/foxess_em). Essentially this means running your own computer at home which will read the data from your inverter every second or so and store it locally. You are then bypassing FoxESS entirely.
 
 ## How can I change an inverter schedule at a specific time, e.g. to reset a schedule at the end of the day?
-On Android this isn't possible. For iOS v2.71 or later you can follow the steps below.
+This can be done by using the Shortcuts app on your device. This is supplied by Apple and the steps below may vary depending on iOS version of device capability.
 
 1) Create a schedule using Energy Stats
-2) Open the Shortcuts app on your device (this is supplied by Apple)
+2) Open the Shortcuts app on your device
 3) Tap the + icon at top right
 4) Tap the 'new shortcut' at the top and choose a meaningful name
 5) Search Actions for 'Activate inverter mode schedule'
@@ -33,20 +33,20 @@ On Android this isn't possible. For iOS v2.71 or later you can follow the steps 
 ## How can I be alerted when my inverter is offline?
 This can be done by using the Shortcuts app on your device. This is supplied by Apple and the steps below may vary depending on iOS version of device capability.
 
-2) Open the Shortcuts app on your device
-3) Tap the + icon
-Search for "Automation", "Time of Day"
-Configure when you'd like the automation to run
-Add more "Time Of Day" automation blocks if you want the automation to run multiple times
-5) Search Actions for "Check Inverter Status", uncheck "Show When Run"
-Search for Scripting, choose `If`
-In the `If` block variable choose "Check Inverter Status", choose "is not" and enter "ONLINE"
-Delete the `Else` block
-Search for "Show notification"
-Drag the "Show notification" between the `If` and `End If`
-Configure the "Show notification"
+1) Open the Shortcuts app on your device
+1) Tap the + icon
+1) Search for "Automation", "Time of Day"
+1) Configure when you'd like the automation to run
+1) Add more "Time Of Day" automation blocks if you want the automation to run multiple times
+1) Search Actions for "Check Inverter Status", uncheck "Show When Run"
+1) Search for Scripting, choose `If`
+1) In the `If` block variable choose "Check Inverter Status", choose "is not" and enter "ONLINE"
+1) Delete the `Else` block
+1) Search for "Show notification"
+1) Drag the "Show notification" between the `If` and `End If`
+1) Configure the "Show notification"
 
-It should look something like this image ![alt](url)
+It should look something like this image <img width="400" src="https://github.com/alpriest/EnergyStats/blob/main/Shortcut-Inverter-Status.png">
 
 ## Why don't the numbers on the power flow add up?
 There are losses in the system which are not available on the FoxESS data feed. E.g. your inverter will use some energy to run which it may take from the Solar/battery feed. If you have greater concerns about the numbers please speak to your installer or ask on one the community or Facebook group.
